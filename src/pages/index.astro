@@ -80,7 +80,7 @@ const person = {
           </p>
           <div class="actions">
             <a class="button" href="#contacto">Hablemos</a>
-            <a class="button plain" href={cv}>Ver currículum (PDF)</a>
+            <a class="button plain" href={cv} target="_blank" rel="noopener">Ver currículum (PDF)</a>
           </div>
         </div>
         <Logo class="hero-logo" />
@@ -150,7 +150,7 @@ const person = {
                   <p>{project.text}</p>
                   <ul class="links">
                     {project.links.map(({ label, href }) => (
-                      <li><a href={href}>{label}<span class="sr"> de {project.name}</span></a></li>
+                      <li><a href={href} target="_blank" rel="noopener">{label}<span class="sr"> de {project.name}</span></a></li>
                     ))}
                   </ul>
                 </div>
@@ -175,7 +175,7 @@ const person = {
             {
               family.map(({ slug, name, href }) => (
                 <li>
-                  <a href={href}>
+                  <a href={href} target="_blank" rel="noopener">
                     <Image src={icon(slug)} alt="" width={56} height={56} loading="lazy" />
                     {name}
                   </a>
@@ -183,7 +183,7 @@ const person = {
               ))
             }
           </ul>
-          <a class="button plain" href={HOME_VLV}>Ver todo en Home vlv</a>
+          <a class="button plain" href={HOME_VLV} target="_blank" rel="noopener">Ver todo en Home vlv</a>
         </div>
       </section>
 
@@ -206,10 +206,10 @@ const person = {
           <h2 id="contacto">¿Tienes un producto que construir o modernizar? Hablemos.</h2>
           <p>Escríbeme por WhatsApp o correo. También estoy en LinkedIn y GitHub.</p>
           <div class="actions">
-            <a class="button" href={contact.whatsapp}>WhatsApp</a>
+            <a class="button" href={contact.whatsapp} target="_blank" rel="noopener">WhatsApp</a>
             <a class="button plain" href={`mailto:${contact.email}`}>{contact.email}</a>
-            <a class="button plain" href={contact.linkedin}>LinkedIn</a>
-            <a class="button plain" href={contact.github}>GitHub</a>
+            <a class="button plain" href={contact.linkedin} target="_blank" rel="noopener">LinkedIn</a>
+            <a class="button plain" href={contact.github} target="_blank" rel="noopener">GitHub</a>
           </div>
         </div>
       </section>
@@ -217,7 +217,7 @@ const person = {
 
     <footer class="bottom wrap">
       <p>Jorge Ignacio Tirado · Michoacán, México</p>
-      <a href={cv}>Currículum (PDF)</a>
+      <a href={cv} target="_blank" rel="noopener">Currículum (PDF)</a>
     </footer>
   </body>
 </html>
