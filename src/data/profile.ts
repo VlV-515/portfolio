@@ -16,7 +16,7 @@ export const jobs = [
       'Llevé el ERP de Angular 6 a Angular 21 por etapas, con el paso completo a standalone components.',
       'Reduje los ciclos de desarrollo del ERP en más del 60%.',
       'También desarrollo y mantengo backend del ERP, para entregar funciones de punta a punta.',
-      'Desarrollé de forma individual, del backend a la interfaz, asistentes de IA para el ERP y otros sistemas internos: resuelven consultas, guían a los usuarios y ejecutan acciones por ellos.',
+      'Estuve a cargo del diseño y desarrollo completo de asistentes de IA para el ERP y otros sistemas internos: resuelven consultas, guían a los usuarios y ejecutan acciones por ellos.',
       'Lideré y desarrollé la aplicación SCM, y la migré de Angular 19 a Angular 21.',
       'Migré la plataforma de e-commerce de Angular 7 a Angular 14 y le di mantenimiento.',
       'Desarrollé 3 aplicaciones híbridas con Ionic y Angular.',
