@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="base" gradientUnits="userSpaceOnUse" x1="0" y1="105" x2="0" y2="919">
+      <stop offset="0" stop-color="#232b3b"/>
+      <stop offset="1" stop-color="#0b0e14"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a6680"/>
+      <stop offset="1" stop-color="#1a2130"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd37a"/>
+      <stop offset="1" stop-color="#e0a234"/>
+    </linearGradient>
+  </defs>
+  <!-- macOS icon grid: an 824 px tile inside 1024 px -->
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="url(#edge)"/>
+  <rect x="105" y="105" width="814" height="814" rx="181" fill="url(#base)"/>
+  <!-- steam that opens like the rays of a sunrise: the Mac is awake -->
+  <g fill="none" stroke-width="68" stroke-linecap="round">
+    <path d="M316 380 L262 292" stroke="#73b8ff"/>
+    <path d="M466 344 V232" stroke="#7fd962"/>
+    <path d="M616 380 L670 292" stroke="#f26d78"/>
+  </g>
+  <!-- the cup -->
+  <path d="M690 536 h26 a84 84 0 0 1 0 168 h-70" fill="none" stroke="#e8ae45" stroke-width="56"/>
+  <path d="M248 460 h436 a36 36 0 0 1 36 36 v42 a254 254 0 0 1 -508 0 v-42 a36 36 0 0 1 36 -36 z" fill="url(#gold)"/>
+</svg>

@@ -8,7 +8,8 @@ En Codex, usa la skill local `caveman` en modo `ultra`. En Claude Code manda el 
 
 ## Comandos
 
-- `npm run dev`: servidor local.
+- `npm run dev`: servidor local (Astro).
+- `npm run check`: tipos. El despliegue lo corre antes del build.
 - `npm run build`: genera `dist/`. Debe pasar antes de cerrar un cambio; el hook de Husky lo corre en cada commit.
 - `npm run preview`: revisa el build.
 
@@ -18,6 +19,12 @@ En Codex, usa la skill local `caveman` en modo `ultra`. En Claude Code manda el 
 - Cada push a `main` publica con `.github/workflows/deploy.yml`.
 - `public/jorge-ignacio-tirado-cv.pdf` y `public/curriculum-vitae-preview.png` son rutas públicas. Se generan en el repo `curriculum-vitae` y se copian aquí; no se editan.
 - Conserva `og:*`, JSON-LD Person, `robots.txt` y `sitemap.xml`. Actualiza `lastmod` cuando cambie el contenido.
+
+## Estructura
+
+- `src/data/profile.ts`: contacto, experiencia y skills. `src/data/projects.ts`: proyectos destacados y el resto de la familia.
+- `src/pages/index.astro`: la página, el SEO y los textos. `src/styles/global.css`: tokens y estilos.
+- Los iconos y las capturas de `src/assets/` son copias de Home vlv.
 
 ## Contenido
 

@@ -1,0 +1,14 @@
+---
+interface Props {
+  class?: string;
+  /** Accessible name. Leave it out when text next to the logo already says it. */
+  label?: string;
+}
+const { class: className, label } = Astro.props;
+const a11y = label ? { role: 'img' as const, 'aria-label': label } : { 'aria-hidden': 'true' as const };
+---
+
+<svg class:list={['logo', className]} viewBox="74 104 1052 512" {...a11y}>
+  <path class="logo-v" d="M120 150L325 570L530 150M670 150L875 570L1080 150"></path>
+  <path class="logo-l" d="M600 350V570"></path>
+</svg>

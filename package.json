@@ -1,16 +1,22 @@
 {
   "name": "ignacio-tirado-portfolio",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview",
+    "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview",
+    "check": "ASTRO_TELEMETRY_DISABLED=1 astro check",
     "prepare": "husky"
   },
+  "dependencies": {
+    "@fontsource-variable/nunito": "^6.0.1",
+    "astro": "^7.4.1"
+  },
   "devDependencies": {
+    "@astrojs/check": "^0.9.12",
     "husky": "^9.1.7",
-    "vite": "^7.1.7"
+    "typescript": "^5.9.3"
   }
 }

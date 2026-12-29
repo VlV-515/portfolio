@@ -1,0 +1,57 @@
+---
+import Logo from './Logo.astro';
+
+const themes = [
+  { value: 'light', name: 'Claro', icon: 'M12 8a4 4 0 1 0 0 8a4 4 0 1 0 0-8M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4' },
+  { value: 'light dark', name: 'Sistema', icon: 'M4 4h16a1.5 1.5 0 0 1 1.5 1.5v10a1.5 1.5 0 0 1-1.5 1.5H4a1.5 1.5 0 0 1-1.5-1.5v-10A1.5 1.5 0 0 1 4 4M8.5 21h7M12 17v4' },
+  { value: 'dark', name: 'Oscuro', icon: 'M20.5 14.2A8.5 8.5 0 1 1 9.8 3.5a6.8 6.8 0 0 0 10.7 10.7' },
+];
+---
+
+<header class="top wrap">
+  <a class="brand" href="#top"><Logo /><span>Ignacio Tirado</span></a>
+
+  <nav class="sections" aria-label="Secciones">
+    <a href="#experiencia">Experiencia</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#skills">Skills</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <fieldset class="segment theme" hidden>
+    <legend class="sr">Tema</legend>
+    {
+      themes.map(({ value, name, icon }) => (
+        <label title={name}>
+          <input type="radio" name="theme" value={value} />
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d={icon} /></svg>
+          <span class="sr">{name}</span>
+        </label>
+      ))
+    }
+  </fieldset>
+</header>
+
+<script>
+  const meta = document.querySelector<HTMLMetaElement>('meta[name="color-scheme"]')!;
+  const theme = document.querySelector<HTMLFieldSetElement>('.theme')!;
+  const show = (value: string) => {
+    meta.content = value;
+    for (const input of theme.querySelectorAll('input')) input.checked = input.value === value;
+  };
+  show(meta.content);
+  theme.hidden = false;
+  theme.addEventListener('change', (event) => {
+    const { value } = event.target as HTMLInputElement;
+    show(value);
+    try {
+      if (value === 'light dark') localStorage.removeItem('color-scheme');
+      else localStorage.setItem('color-scheme', value);
+    } catch {
+      // Almacenamiento bloqueado: el tema se aplica solo a esta visita.
+    }
+  });
+  addEventListener('storage', (event) => {
+    if (event.key === 'color-scheme' || event.key === null) show(event.newValue ?? 'light dark');
+  });
+</script>
