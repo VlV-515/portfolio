@@ -16,6 +16,7 @@ export const jobs = [
       'Llevé el ERP de Angular 6 a Angular 21 por etapas, con el paso completo a standalone components.',
       'Reduje los ciclos de desarrollo del ERP en más del 60%.',
       'También desarrollo y mantengo backend del ERP, para entregar funciones de punta a punta.',
+      'Implementé asistentes de IA en sistemas internos, incluido el ERP, que resuelven consultas y guían a los usuarios.',
       'Lideré y desarrollé la aplicación SCM, y la migré de Angular 19 a Angular 21.',
       'Migré la plataforma de e-commerce de Angular 7 a Angular 14 y le di mantenimiento.',
       'Desarrollé 3 aplicaciones híbridas con Ionic y Angular.',
@@ -53,6 +54,6 @@ export const skills = [
   { name: 'Backend y datos', items: ['Node.js', 'Go', 'Python', 'PHP', 'Java', 'REST APIs', 'OpenAPI / Swagger', 'JWT', 'PostgreSQL', 'MySQL', 'MongoDB', 'Firebase'] },
   { name: 'Móvil y escritorio', items: ['Ionic', 'Tauri', 'Rust', 'Svelte'] },
   { name: 'Pruebas', items: ['Jest', 'Playwright', 'Testing Library', 'Pruebas unitarias', 'Pruebas E2E'] },
-  { name: 'IA aplicada', items: ['Agentes de IA', 'MCP', 'Desarrollo guiado por especificaciones (SDD)', 'TDD'] },
+  { name: 'IA aplicada', items: ['Asistentes de IA en productos', 'Agentes de IA', 'MCP', 'Desarrollo guiado por especificaciones (SDD)', 'TDD'] },
   { name: 'Entrega', items: ['Git', 'GitHub Actions', 'Docker', 'npm', 'Vite', 'Jira', 'SCRUM'] },
 ];
