@@ -25,6 +25,14 @@ export const jobs = [
     ],
   },
   {
+    company: 'Freelance',
+    role: 'Desarrollador de software',
+    place: 'Michoacán, México',
+    from: { iso: '2021', text: '2021' },
+    to: { iso: '2022', text: '2022' },
+    points: ['Desarrollé páginas web y programas de escritorio como desarrollador independiente.'],
+  },
+  {
     company: 'Bit Solutions',
     role: 'Frontend Developer',
     place: 'Jalisco, México',
