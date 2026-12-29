@@ -160,4 +160,3 @@ Si quieres hablar de frontend con Angular, backend en Go o IA aplicada al desarr
 ## Mantenimiento
 
 - Guía principal para agentes: [`AGENTS.md`](./AGENTS.md)
-- Mapa repo-native para Codex: [`.codex/README.md`](./.codex/README.md)
