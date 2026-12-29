@@ -17,7 +17,7 @@ export const jobs = [
       'Reduje los ciclos de desarrollo del ERP en más del 60%.',
       'También desarrollo y mantengo backend del ERP, para entregar funciones de punta a punta.',
       'Lideré y desarrollé la aplicación SCM, y la migré de Angular 19 a Angular 21.',
-      'Migré y mantengo la plataforma de e-commerce, de Angular 7 a Angular 14.',
+      'Migré la plataforma de e-commerce de Angular 7 a Angular 14 y le di mantenimiento.',
       'Desarrollé 3 aplicaciones híbridas con Ionic y Angular.',
       'Diseñé y construí el sitio de la empresa con Astro.',
       'Implementé SCRUM con Jira, hago entrevistas técnicas y doy mentoría a desarrolladores junior.',
